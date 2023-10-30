@@ -1,6 +1,8 @@
+# Hey!
+
 Welkom op de wiki van mijn schets-je-ontwikkeling opdracht!
 
-Hieronder kun je verder navigeren:
+## Hieronder kun je verder navigeren:
 
 Stap 1: Reflecteren <br>
 [reflecteren]
